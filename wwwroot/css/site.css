@@ -1,0 +1,119 @@
+body {
+    background: #0a0f1f;
+    font-family: "Orbitron", "Segoe UI", sans-serif;
+    color: #e0e0e0;
+}
+
+h1, .display-4 {
+    text-align: center;
+    margin-top: 40px;
+    font-weight: 700;
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff, 0 0 25px #008cff;
+}
+
+.card {
+    background: rgba(10, 20, 40, 0.8);
+    border-radius: 14px;
+    padding: 30px;
+    margin: 40px auto;
+    border: 1px solid #00eaff;
+    box-shadow: 0 0 20px rgba(0, 234, 255, 0.3), inset 0 0 10px rgba(0, 234, 255, 0.2);
+    backdrop-filter: blur(6px);
+}
+
+label {
+    font-weight: 600;
+    color: #8be9fd;
+    text-shadow: 0 0 5px #00eaff;
+}
+
+select.form-select {
+    background: #0d162b !important;
+    color: #00eaff !important;
+    border: 2px solid #00eaff !important;
+    border-radius: 8px !important;
+    padding: 12px !important;
+    font-size: 16px !important;
+    font-weight: 600;
+    transition: 0.25s;
+    box-shadow: 0 0 15px rgba(0, 234, 255, 0.3) !important;
+}
+
+    select.form-select:focus {
+        border-color: #ff00ff !important;
+        box-shadow: 0 0 15px #ff00ff, 0 0 25px #8a00ff !important;
+        outline: none !important;
+    }
+
+    select.form-select option {
+        background: #0d162b;
+        color: #00eaff;
+        font-weight: 600;
+    }
+
+.btn-primary {
+    background: #00eaff;
+    border-color: #00eaff;
+    color: #000;
+    font-size: 17px;
+    padding: 12px 26px;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: 0.25s;
+    box-shadow: 0 0 12px #00eaff, 0 0 25px #00bcd4;
+}
+
+    .btn-primary:hover {
+        background: #00bcd4;
+        border-color: #00bcd4;
+        transform: translateY(-3px);
+        box-shadow: 0 0 20px #00eaff;
+    }
+
+.btn-danger {
+    background: #ff003c;
+    border-color: #ff003c;
+    color: #fff;
+    font-size: 17px;
+    padding: 12px 26px;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: 0.25s;
+    box-shadow: 0 0 12px #ff003c, 0 0 25px #ff005e;
+}
+
+    .btn-danger:hover {
+        background: #ff005e;
+        border-color: #ff005e;
+        transform: translateY(-3px);
+        box-shadow: 0 0 20px #ff005e;
+    }
+
+.btn {
+    margin-right: 12px;
+}
+
+.navbar {
+    background: #0d1226 !important;
+    border-bottom: 1px solid #00eaff;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #00eaff !important;
+    font-weight: 700;
+    text-shadow: 0 0 8px #00eaff;
+}
+
+    .nav-link:hover {
+        color: #ff00ff !important;
+        text-shadow: 0 0 10px #ff00ff;
+    }
+
+@media (max-width: 768px) {
+    .card {
+        width: 95%;
+    }
+}
